@@ -1,45 +1,67 @@
-<img src="./assets/banner.jpg" alt="Tanmoy Barua" />
+<img src="./assets/banner.jpg" alt="Tanmoy Barua" width="100%" />
 
-<h1 align="center">Tanmoy Barua</h1>
-<h3 align="center">Cybersecurity specialist and ethical hacker · Los Angeles</h3>
+<div align="center">
 
-<p align="center">I find the weak point, then I ship the fix — starting with SQL-Sanitizer.</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=2800&pause=700&color=3DFF8A&center=true&vCenter=true&width=720&height=56&lines=Tanmoy+Barua;Cybersecurity+Specialist;Ethical+Hacker;Secure+Full-Stack+Engineer;Open-Source+Author" alt="Tanmoy Barua" />
 
-<p align="center">
-  <a href="https://portfolioty.vercel.app">Site</a> ·
-  <a href="https://linkedin.com/in/tanmoybarua">LinkedIn</a> ·
-  <a href="https://www.npmjs.com/~tanmoy_barua">NPM</a> ·
-  <a href="mailto:tanmoy.b.dev@gmail.com">Email</a>
-</p>
+I find the weak point, then I ship the fix — starting with **SQL-Sanitizer**.
 
-Open for security work. M.S. Computer Science at Westcliff. I build secure products and publish the guard that sits in front of the query.
+[![Los Angeles](https://img.shields.io/badge/Los_Angeles-040806?style=for-the-badge&logo=googlemaps&logoColor=FF9A1F&labelColor=0c2418)](https://portfolioty.vercel.app)
+[![Open for security work](https://img.shields.io/badge/Open_for_security_work-041208?style=for-the-badge&color=3DFF8A&labelColor=3DFF8A)](mailto:tanmoy.b.dev@gmail.com)
+[![Site](https://img.shields.io/badge/Portfolio-040806?style=for-the-badge&logo=vercel&logoColor=D6E24A&labelColor=0c2418)](https://portfolioty.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-040806?style=for-the-badge&logo=linkedin&logoColor=3DFF8A&labelColor=0c2418)](https://linkedin.com/in/tanmoybarua)
+[![NPM](https://img.shields.io/badge/NPM-040806?style=for-the-badge&logo=npm&logoColor=FF9A1F&labelColor=0c2418)](https://www.npmjs.com/~tanmoy_barua)
 
-## Selected work
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9A1F,45:D6E24A,100:3DFF8A&height=70&section=header" width="100%" alt="" />
 
-- **[SQL-Sanitizer](https://www.npmjs.com/~tanmoy_barua)** — an open-source guard that cleans untrusted input before it can reach a query. 500+ downloads a week.
-- **Debt Destroyer** — a personal finance app for balances and payoff. The data is private, so the product only shows what a user should be able to see.
-- **California Buddhist Meditation Center** — the center’s public site. I built it and still maintain it.
+</div>
 
-## Now
+## What I ship
 
-Full-stack JavaScript developer at MakeUp Coders in Los Angeles. Input, access, and the paths an attacker would try are part of the build, not a later pass.
+<table>
+<tr>
+<td width="33%" valign="top">
 
-## Stack
+### SQL-Sanitizer
+An open-source guard that cleans untrusted input before it can reach a query.
 
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" /></a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40" /></a>
-  <a href="https://nodejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40" /></a>
-  <a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40" /></a>
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40" /></a>
-  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" width="40" height="40" /></a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40" /></a>
-  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40" /></a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40" /></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40" /></a>
-</p>
+**500+ downloads / week**
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Tanmoy-Barua&show_icons=true&hide_border=true&title_color=3DFF8A&icon_color=FF9A1F&text_color=D8FFE8&bg_color=040806" alt="Tanmoy Barua GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Tanmoy-Barua&layout=compact&hide_border=true&title_color=FF9A1F&text_color=D8FFE8&bg_color=040806" alt="Most used languages" />
-</p>
+[View on NPM](https://www.npmjs.com/~tanmoy_barua)
+
+</td>
+<td width="33%" valign="top">
+
+### Debt Destroyer
+A personal finance app for balances and payoff. Private data, so the product shows only what a user should see.
+
+</td>
+<td width="33%" valign="top">
+
+### Meditation Center
+The California Buddhist Meditation Center’s public site. I built it, and I still maintain it.
+
+</td>
+</tr>
+</table>
+
+M.S. Computer Science at Westcliff. Full-stack JavaScript at **MakeUp Coders**, Los Angeles. Input, access, and the paths an attacker would try are part of the build, not a later pass.
+
+<div align="center">
+
+### Stack
+
+<img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,next,aws,docker,postgres,mongodb,git&perline=10" alt="JavaScript, TypeScript, Node.js, React, Next.js, AWS, Docker, PostgreSQL, MongoDB, Git" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=Tanmoy-Barua&show_icons=true&hide_border=true&rank_icon=github&title_color=3DFF8A&icon_color=FF9A1F&text_color=D8FFE8&bg_color=040806" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=Tanmoy-Barua&layout=compact&hide_border=true&title_color=FF9A1F&text_color=D8FFE8&bg_color=040806" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=Tanmoy-Barua&hide_border=true&background=040806&stroke=12361f&ring=3DFF8A&fire=FF9A1F&currStreakLabel=D8FFE8&sideLabels=a5b49c&currStreakNum=3DFF8A&sideNums=D8FFE8&dates=a5b49c" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanmoy-Barua&bg_color=040806&color=a5b49c&line=3DFF8A&point=FF9A1F&area=true&hide_border=true" alt="Contribution activity" width="100%" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=Tanmoy-Barua&column=4&margin-w=12&margin-h=12&no-frame=true&no-bg=true&title=3DFF8A&text=D8FFE8&rank=FF9A1F" alt="GitHub trophies" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DFF8A,55:D6E24A,100:FF9A1F&height=90&section=footer" width="100%" alt="" />
+
+</div>
