@@ -49,9 +49,21 @@ M.S. Computer Science at Westcliff. Full-stack JavaScript at **MakeUp Coders**, 
 
 <div align="center">
 
-### Stack
+### Technical stack
 
-<img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,next,aws,docker,postgres,mongodb,git&perline=10" alt="JavaScript, TypeScript, Node.js, React, Next.js, AWS, Docker, PostgreSQL, MongoDB, Git" />
+Languages, the app layer, and the platform behind the security work.
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=js,ts,py,html,css&perline=5" alt="JavaScript, TypeScript, Python, HTML, CSS" />
+
+**Application**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,react,next&perline=4" alt="Node.js, Express, React, Next.js" />
+
+**Data and infrastructure**
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase,aws,docker,git&perline=6" alt="MongoDB, PostgreSQL, Firebase, AWS, Docker, Git" />
 
 <img src="https://github-readme-stats.vercel.app/api?username=Tanmoy-Barua&show_icons=true&hide_border=true&rank_icon=github&title_color=3DFF8A&icon_color=FF9A1F&text_color=D8FFE8&bg_color=040806" alt="GitHub stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Tanmoy-Barua&layout=compact&hide_border=true&title_color=FF9A1F&text_color=D8FFE8&bg_color=040806" alt="Most used languages" />
