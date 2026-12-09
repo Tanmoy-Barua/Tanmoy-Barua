@@ -65,14 +65,9 @@ Languages, the app layer, and the platform behind the security work.
 
 <img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase,aws,docker,git&perline=6" alt="MongoDB, PostgreSQL, Firebase, AWS, Docker, Git" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=Tanmoy-Barua&show_icons=true&hide_border=true&rank_icon=github&title_color=3DFF8A&icon_color=FF9A1F&text_color=D8FFE8&bg_color=040806" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=Tanmoy-Barua&layout=compact&hide_border=true&title_color=FF9A1F&text_color=D8FFE8&bg_color=040806" alt="Most used languages" />
+<br/>
 
 <img src="https://streak-stats.demolab.com?user=Tanmoy-Barua&hide_border=true&background=040806&stroke=12361f&ring=3DFF8A&fire=FF9A1F&currStreakLabel=D8FFE8&sideLabels=a5b49c&currStreakNum=3DFF8A&sideNums=D8FFE8&dates=a5b49c" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanmoy-Barua&bg_color=040806&color=a5b49c&line=3DFF8A&point=FF9A1F&area=true&hide_border=true" alt="Contribution activity" width="100%" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=Tanmoy-Barua&column=4&margin-w=12&margin-h=12&no-frame=true&no-bg=true&title=3DFF8A&text=D8FFE8&rank=FF9A1F" alt="GitHub trophies" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DFF8A,55:D6E24A,100:FF9A1F&height=90&section=footer" width="100%" alt="" />
 
