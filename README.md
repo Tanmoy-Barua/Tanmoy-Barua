@@ -1,4 +1,4 @@
-<img src="./assets/banner.jpg" alt="Tanmoy Barua" width="100%" />
+<img src="./assets/banner.jpg?v=2" alt="Tanmoy Barua" width="100%" />
 
 <div align="center">
 
